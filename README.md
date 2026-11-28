@@ -36,6 +36,8 @@ Here are some ideas to get you started:
 ## Связь со мной
 **Telegram:** ```@rom_sozpgt```
 
+**Почта:** ```roma_sozontov@mail.ru```
+
 **Резюме:** 
 * Хабр Карьера: https://career.habr.com/romsozon#skills-list
 * hh.ru: https://omsk.hh.ru/resume/63b5e65aff0ea1c18a0039ed1f666878747a46
