@@ -38,7 +38,7 @@ Here are some ideas to get you started:
 
 **Почта:** ```roma_sozontov@mail.ru```
 
-**Резюме:** 
+## Резюме 
 * Хабр Карьера: https://career.habr.com/romsozon#skills-list
 * hh.ru: https://omsk.hh.ru/resume/63b5e65aff0ea1c18a0039ed1f666878747a46
 
