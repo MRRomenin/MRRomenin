@@ -1,4 +1,6 @@
-## Hi there 👋
+## Всем привет <img src="https://www.kolobok.us/smiles/personal/hi.gif" align="absmiddle" width="40" alt="secret">
+
+Я **Python Backend Developer**
 
 <!--
 **MRRomenin/MRRomenin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,6 +16,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Основной стек технологий
+![Python](https://img.shields.io/badge/Python-3.14-2B5B84?style=flat&logo=python&logoColor=white&labelColor=1E2229)
+![Django](https://img.shields.io/badge/Django-6.1.1-185C37?style=flat&logo=django&logoColor=white&labelColor=1E2229)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-336791?style=flat&logo=postgresql&logoColor=white&labelColor=1E2229)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-29.9.3-1D63ED?style=flat&logo=docker&logoColor=white&labelColor=1E2229)
+
+## Связь со мной
+**Telegram:** ```@rom_sozpgt```
+
+**Резюме:** 
+* Хабр Карьера: https://career.habr.com/profile 
+* hh.ru: https://omsk.hh.ru/resume/63b5e65aff0ea1c18a0039ed1f666878747a46
 
 ```text
 JUXZx/xXdmw] .      ..           .'.      .       
