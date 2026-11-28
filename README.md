@@ -16,39 +16,21 @@ Here are some ideas to get you started:
 -->
 
 ```text
-CCUQQ\Qmf(\/j/vmdqmmZq1 .                       ...........                        ..               
-QXXYYXZkJ//fvunJdbwmZmQ"..                   .'.           ..'...                   .               
-mzzzzUpwUuuzCUYUZh*kmZw\ .                ...   .,l>~~<iI,'      .'.                ..              
-YYYcczQLUUUJQkdpwb#W*dOC;..              .   ifQhWB@$$$@%WoqCr}!'   ...              .              
-nncYYYQYcXUQQLaW*hpqboam/ .             . '(q@$$$$$$$$$$$$$$$$$@aC|I   ..            .              
-vnjjunvcCJUJbmYwoM#bqqbkw}..           . +k$$$$$$$$$$$$$$$$$$@$$$$$Bm)^  .           ..             
-xuvvccYcrvvvw#aqQwk*wQCYx)'          .' ^W$@@@B%%%BB@@$$$$$$$$$$$$$$$$*t` .           .             
-fjrnz/(vffrnYCwahqZO:'`'               `t$@$@BBBB@@@@@@$$$$$$$$$$$$$$$$$h_ .                        
-fjftj/\cJUrfvQcYCdO>....''..       ..,z#$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@$$( .                       
-/t\tja@vzJxuXJCCXUf .    ............d$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$+ .                      
-|||ttM$uzc}(tUXfcC(..          ...''.Z$$$$&#oo**#M&%@$$$$$$$$$$$$$$$$$$$$@$O .                      
-ft/ttW@fcc?-[vu-]U{ .              ..`v%*LUYUYUUJLOwdaM8B$$$$$$$$$$$$$$$$@$m .            .         
-ttffr8%fcu?-[cv|/Y[ .                  +CvuxuvYJLOwppZOwpkW@$$$$$$$$$$$$$@$~ .         .."i         
-((\|jB8nJu}]}vr)|Y? .               ..,OW%$dnUM$$$@@B8#pLLQp8$$$$$$$$$$$$$x .          ..~< .       
-tfxfr$Mtzn}}{vj{{Y? .               . ,hBBOnjXd&$$B88B%&pCJUb@$$$$$$$$$$#| '..           -; .       
-11|(j$*/Yr~_}uf))Y+ . ..        .....' jmf?(nXU0boM##*kqOJYXqB$$$%8$$W0(^ .           . `[`   .     
-{}}}j$h)zj<_{UzftX~..   . . ....    'lI_fCmqJXUrfxnnnxxnuvzXh$@#kpp#a:   ..           . I[          
-/\\(z$azCj-[tq0CzY<  ';'        ,;"^`[-+{Lddb0c/|)))|tjnvXJLkaQ*aCaL" '...   '.       ..<?..  I`....
-\\\)Y$*h#Y(|fJJffX?`~{Lzi'^.i!;_Uc\|1anfcJO0LUzvrfftjnuXUCLOZCUqhXm> .  . `  ,^.        ]!....i     
-tt/ro$od8*QddnCutJ}[0f**)I!}&ZCowOZZZMXQ0mqqqqdwLzcczXYYJCQQQCXxnZ) '  . >1' ,` .'''.'.)u`   'i`^```
-nxxuo$@o#&ahpk&oCL}CwQB%wJw8$%bdqqdpq8L1fzzvuucULLLLCCCJJCQZbka#&ar^....iYC< ;`"(|(||\foU()))(nuuxrr
-YqqJ*$@B%@$mL$$#QCv/cLOoo*&$$@8aOdQQmMcruvuuuuzUL0OOOOOOOmppZo$$8op]    )qdt`I [jjXXYYUXnYXXXYXzUqk*
-tvZoM$@$@@$@W$dCZoBBMahdbB8@$@8@88MM%8qaokhooahhbbddddbbdqZL0B$&M8%di^Ij#%8MO11u(\vcccznnXXUJJQqpao0
-jtno$$B$$@$$$8w#@hW%*WWWMBB8o&@$$$$$$$%#**ObaaaahkddppqmQJJJZ$%BB8MhOfvOOhhoYxc\\{[{(|jntjvcccJabmUY
-cf\v&$@B%&W$$@8Bho$B%8hbOQpa8$$$$%$$$$M&$$ULZZmwmOLCUJCJYUJUq$$@88%&aaawqmZdpZbQ1f)x[tpbwZaodm#*hoLZ
-bwYno$@%$%8$$%h%MW##8&ohdQkZQUqB%B@#*BB$8kZYUCCCJUYXzzccvzCOb8$%akZCbB%aOwoadwbZcYvJvmoooaMWha&WM&wa
-)tq@@$$$$%8B%$@$&OxuoMkh*dmwZ0qMW&8M&@@$&!(UCUJUUUXczcuncJC)}&$$$$8bhabddkhwko*ZYXxUJMM#&%&&hW8&&Wb%
-t/cp@$%B$B&W*MBW*B$$@%888BB8%8WMW8@$$$$$v` ^|JYzcvunxjnXu[, c$$$$$$$$@@B%&*hhdwCzJU0Co#MWB8&h8%&%#o$
-0ZOOBBmZZpa*@*w0p8$$$$@@@$@BBBBB@@$$@oX_ :?f1-YCYzcxjnx-' "~#$$$$$$$$@$$$$$$$B%8&WW#&&&&88%8M@%8@##@
-LQOZ@BOOmZQd%&#8$$$$$$$$$$$$$$$$$$$$&UcQoMO0C-+fXYj->l  `,"C$$$$$$$$$$$$$$$$$$$$$$$$$$$B&oW%@$B%$a&$
-Xcnz$WZMW&8%B$$$$$$$$$$$$$$$$$$$$$$$$$$$$$x?[{<^!-<!!>+f\`c$$$$$$$$$$$$$$$$$$$$$$$$$$$$$BB%@@BBB%WM%
-jXUZ$8a$$$$$%$$$$$$$$$$$$$$$$$$$$$$$$$@$@$YII:,;Ii~-[/\//O$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@@$$BBB88B@@@
-*8$$$$$B@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$d;``'``'''i~<>c$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$op#$$$$$$$$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$B]`'     `IIIr$$$$$$$$$$$$@@@$$$$$$$$$$$$$$$$$$@d\/Cp*8@@$
-XJuzzOUY#$$$$$$$$$$$$@BBBB@@@@$$$$$$$$$$$$$zI     .:I!tB@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$W1>_]\vQp
+JUXZx/xXdmw] .      ..           .'.      .       
+UzYZYXQZdabU' .    .  :{nYJUcj{>`   .     .       
+uuzXXCwbahao\..   . ,J8$$$$$$$$$M0)` .            
+rnrjnn0qpm}-i.   . "Q$@B%BB@@@$$$$$*| .           
+t\Y0zrzY0?   ...' [B$$$$$$$$$$$$$$$$$x .          
+/(wbr[jfx>.'.   ..imbQQQOdaMB$$$$$$B$o .    .'    
+t|qqx]//ji.'    .' ]*Qnh&WMhZpB$$$$$B[..  . :: .  
+(1pZf-ttjl   ..   .[mncZhahdCcM$8@Mci . ....i^. ..
+|{dbu-vYu;^i   '>:+]ndOx((/rcCdbqQ;   '.    i  '  
+ftMWa00Lu{ca1)OCmCdYYQCLXvzYJO0Cm~ .!> `;I;[1,I<!l
+XZ8B@W*#0LZh#$$WbdoJXCJQmwwmmZk@8z ^0Z!~jczUcczUmd
+jJ@@B$@h#$&aaM&$$$@W8dkhdwmmLJ#@&WXJkoLc(|/zzLCdkQ
+zJ%$BBBB*qMawwZoB88$bnCCUzccUzp$Md#*mdbqunC##Wo&#k
+uq@**#Wa*&%8B8WW8@8q><rYYuxt?:b$$$%%%M#bmwa&8&WBW&
+YJ&mda8W@$$$$$$$$$#mhz1?f}~<^n$$$$$$$$$$$$$@8B@BW&
+mo$@$$$$$$$$$$$$$$$$$\`^";_[Q$$$$$$$$$$$$$$$B#B$$$
+oaaaB$$$$$$@@$$$$$$@$O'. ';j$$$$$$$$$$$$$$$$@pfYq*
 ```
