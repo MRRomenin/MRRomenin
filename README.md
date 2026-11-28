@@ -17,15 +17,21 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## Основной стек технологий
-![Python](https://img.shields.io/badge/Python-3.14-2B5B84?style=flat&logo=python&logoColor=white&labelColor=1E2229)
-![Django](https://img.shields.io/badge/Django-6.1.1-185C37?style=flat&logo=django&logoColor=white&labelColor=1E2229)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-336791?style=flat&logo=postgresql&logoColor=white&labelColor=1E2229)
+## Стек технологий
+
+**Backend и инфраструктура**
+
+![Python](https://img.shields.io/badge/Python-2B5B84?style=flat&logo=python&logoColor=white&labelColor=1E2229)
+![Django](https://img.shields.io/badge/Django-185C37?style=flat&logo=django&logoColor=white&labelColor=1E2229)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white&labelColor=1E2229)
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat&logo=docker&logoColor=white&labelColor=1E2229)
+
+**Веб-основы и фронтенд**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-29.9.3-1D63ED?style=flat&logo=docker&logoColor=white&labelColor=1E2229)
 
 ## Связь со мной
 **Telegram:** ```@rom_sozpgt```
