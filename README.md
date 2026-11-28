@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## Связь со мной
+## Связь со мной <img src="https://www.kolobok.us/smiles/madhouse/telephone.gif" align="absmiddle" width="40" alt="secret">
 **Telegram:** ```@rom_sozpgt```
 
 **Почта:** ```roma_sozontov@mail.ru```
