@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white&labelColor=1E2229)
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat&logo=docker&logoColor=white&labelColor=1E2229)
 
-**Веб-основы и фронтенд**
+**Веб-основы и frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
